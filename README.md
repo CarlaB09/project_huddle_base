@@ -3,10 +3,12 @@
 The purpose of this project is to test our knowledge and skills acquired in advanced HTML + CSS using Flexbox concepts.
 A Frontend Mentor project to create a responsive page.
 
+[Live Page Link](https://github.com/CarlaB09/project_huddle_base/deployments/github-pages)
+
+
 #### Technologies used:
 *  HTML
 *  CSS
-[Page Link](xxxx)
 
 [Frontend Mentor link](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0/)
 
